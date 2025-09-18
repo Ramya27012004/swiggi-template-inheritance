@@ -1,0 +1,70 @@
+
+{% extends 'dummy.html' %}
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="stylesheet" href="{%static 'css/bootstrap.min.css' %}.css">
+  {% block title %}
+  <title>Food</title>
+  {% endblock%}
+</head>
+
+<body>
+  {% block body_block %}
+
+  <div>
+    <div class="row row-cols-4 g-3 mt-1">
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'images/biryani.avif' %}" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title text-center">Biryani</h5>
+            <p class="card-text"style="font-size: 10px;">Some quick example text to build on the card title and make up the bulk of the card's
+              content.</p>
+            <a href="#" class="btn btn-primary d-block mx-auto">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'images/burgers.avif' %}" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title text-center">Burgers</h5>
+            <p class="card-text"style="font-size: 10px;">Some quick example text to build on the card title and make up the bulk of the card's content.
+            </p>
+            <a href="#" class="btn btn-primary d-block mx-auto">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'images/cake.avif' %}" class="card-img-top w-100" alt=""style="height: 120px; ">
+          <div class="card-body">
+            <h5 class="card-title text-center">Cake</h5>
+            <p class="card-text" style="font-size: 10px;">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+            <a href="#" class="btn btn-primary d-block mx-auto">Order</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="{% static 'images/Rolls.avif' %}" class="card-img-top" alt="..."style="height: 120px;">
+          <div class="card-body">
+            <h5 class="card-title text-center">Rolls</h5>
+            <p class="card-text"style="font-size: 10px;">Some quick example text to build on the card title and make up the bulk of the card's
+              content.</p>
+            <a href="#" class="btn btn-primary d-block mx-auto">Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  {% endblock%}
+</body>
+
+</html>
